@@ -296,3 +296,6 @@ Known gaps in this tree:
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
